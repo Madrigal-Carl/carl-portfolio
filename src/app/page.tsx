@@ -8,11 +8,11 @@ import { TechStack } from "@/components/home/tech-stack";
 import { Experience } from "@/components/home/experience";
 import { Education } from "@/components/home/education";
 import { ContactFooter } from "@/components/home/contact-footer";
-import { getFeaturedProjects } from "@/lib/projects";
+import { getCaseStudyOrder, getFeaturedProjects } from "@/lib/projects";
 
 export default function HomePage() {
   const featured = getFeaturedProjects();
-  const showcase = featured.map((project) => ({
+  const showcase = getCaseStudyOrder().map((project) => ({
     slug: project.slug,
     name: project.name,
     category: project.category,
