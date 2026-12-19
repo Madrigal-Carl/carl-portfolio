@@ -13,6 +13,11 @@ export const projects: Project[] = [
     eyebrow: "Job portal · Overseas recruitment",
     tags: ["web"],
     summary: "Verified overseas jobs from DMW-accredited agencies.",
+    featured: {
+      order: 1,
+      description: "An overseas job portal where applicants find jobs from DMW-accredited recruitment agencies, and agencies manage job posts, applications and interviews in one dashboard.",
+      stack: ["Laravel", "React", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb", "Tailwind CSS"],
+    },
     lead: "An overseas job portal where applicants find landbased and seabased jobs from DMW-accredited Philippine recruitment agencies, and agencies run their job posts, applications and interviews in one dashboard.",
     meta: {
       role: "Full-stack developer",
@@ -86,7 +91,7 @@ export const projects: Project[] = [
     tags: ["web"],
     summary: "A CRM for client onboarding, quotes and bookings.",
     featured: {
-      order: 3,
+      order: 2,
       description: "A CRM for client onboarding, service inquiries and quotation tracking, with real-time messaging and booking management.",
       stack: ["Laravel", "React.js", "TypeScript", "Inertia.js", "PostgreSQL", "Redis", "AWS S3"],
     },
@@ -160,6 +165,11 @@ export const projects: Project[] = [
     eyebrow: "Marketplace · AgTech",
     tags: ["web"],
     summary: "A coffee marketplace and community for Marinduque.",
+    featured: {
+      order: 3,
+      description: "A coffee marketplace and community for Marinduque: buyers order online, farmers sell their beans and keep farm records, and everyone shares tips in one hub.",
+      stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO", "Mapbox", "Tailwind CSS"],
+    },
     lead: "A coffee marketplace and community for Kaluppa in Marinduque: buyers order online, farmers sell their beans and keep farm records, and everyone shares tips and news in one hub.",
     meta: {
       role: "Full-stack developer",
@@ -234,11 +244,6 @@ export const projects: Project[] = [
     eyebrow: "AgTech",
     tags: ["web"],
     summary: "One platform to manage farmers, farms and farm resources.",
-    featured: {
-      order: 1,
-      description: "A centralized platform for managing farmers, farms, crops, livestock and equipment — with resource requests, incident reporting and exportable reports.",
-      stack: ["React.js", "Node.js", "Express.js", "MongoDB", "TanStack Query", "Tailwind CSS"],
-    },
     lead: "A centralized platform for agricultural offices to manage farmer registries, crops, livestock, equipment and resource requests — with audit logs and real-time analytics.",
     meta: {
       role: "Full-stack developer",
@@ -443,11 +448,6 @@ export const projects: Project[] = [
     eyebrow: "EdTech · Special needs education",
     tags: ["web", "mobile"],
     summary: "Offline learning games for special needs education.",
-    featured: {
-      order: 2,
-      description: "An offline-capable learning app for special needs education — 20+ games including Filipino Sign Language — plus a teacher portal with automated grading and weekly parent emails.",
-      stack: ["Flutter", "Dart", "Flame", "SQLite", "Laravel", "Livewire", "MySQL"],
-    },
     lead: "An offline-capable mobile learning app for special needs education, paired with a web platform where teachers and admins manage lessons, grading, progress and awards.",
     meta: {
       role: "Full-stack & mobile developer",

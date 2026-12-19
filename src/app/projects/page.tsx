@@ -5,7 +5,7 @@ import { projects } from "@/lib/projects";
 import { profile } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "All projects",
+  title: "Selected projects",
   description: "Web platforms, mobile apps and AI tools by Carl Madrigal.",
 };
 
@@ -26,7 +26,7 @@ export default function ProjectsPage() {
         <div className="flex flex-col gap-5">
           <span className="font-display text-[15px] font-semibold text-muted">Projects</span>
           <h1 className="font-display text-[clamp(40px,6vw,72px)] font-semibold leading-[1.02] tracking-[-0.03em]">
-            All projects
+            Selected projects
           </h1>
           <p className="max-w-[640px] text-[19px] leading-[1.55] text-muted">
             Web platforms, mobile apps and AI tools I&apos;ve designed, built and shipped — from client systems to school and
