@@ -16,14 +16,15 @@ export const projects: Project[] = [
     featured: {
       order: 1,
       description: "An overseas job portal where applicants find jobs from DMW-accredited recruitment agencies, and agencies manage job posts, applications and interviews in one dashboard.",
-      stack: ["Laravel", "React", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb", "Tailwind CSS"],
+    stack: ["Laravel", "React", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb", "Tailwind CSS"],
     },
     lead: "An overseas job portal where applicants find landbased and seabased jobs from DMW-accredited Philippine recruitment agencies, and agencies run their job posts, applications and interviews in one dashboard.",
     meta: {
-      role: "Full-stack developer",
+      role: "Tech lead · Full-stack developer",
       timeline: "2026 · In development",
       platform: "Web · Responsive",
     },
+    repos: ["https://github.com/Madrigal-Carl/opapjobs"],
     stack: ["Laravel", "React", "TypeScript", "Inertia.js", "PostgreSQL", "Laravel Reverb", "Laravel Fortify", "Spatie Permission", "ApexCharts", "Tailwind CSS", "Pest"],
     theme: { brand: "#112A44", accent: "#1F7A75", tint: "#F7F4EE" },
     mockup: {
@@ -93,7 +94,7 @@ export const projects: Project[] = [
     featured: {
       order: 2,
       description: "A CRM for client onboarding, service inquiries and quotation tracking, with real-time messaging and booking management.",
-      stack: ["Laravel", "React.js", "TypeScript", "Inertia.js", "PostgreSQL", "Redis", "AWS S3"],
+      stack: ["Laravel", "React", "TypeScript", "Inertia.js", "PostgreSQL", "Redis", "AWS S3"],
     },
     lead: "A CRM platform for client onboarding, service inquiries and quotation tracking, with real-time messaging and booking management.",
     meta: {
@@ -168,7 +169,7 @@ export const projects: Project[] = [
     featured: {
       order: 3,
       description: "A coffee marketplace and community for Marinduque: buyers order online, farmers sell their beans and keep farm records, and everyone shares tips in one hub.",
-      stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO", "Mapbox", "Tailwind CSS"],
+    stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO", "Mapbox", "Tailwind CSS"],
     },
     lead: "A coffee marketplace and community for Kaluppa in Marinduque: buyers order online, farmers sell their beans and keep farm records, and everyone shares tips and news in one hub.",
     meta: {
@@ -177,6 +178,7 @@ export const projects: Project[] = [
       platform: "Web · Responsive",
     },
     liveUrl: "https://kape-konek-five.vercel.app/",
+    repos: ["https://github.com/Madrigal-Carl/kapekonekv2"],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Mongoose", "TanStack Query", "Zustand", "Socket.IO", "BullMQ", "Valkey", "Mapbox", "Cloudinary", "Brevo", "Tailwind CSS", "Vercel", "Render"],
     theme: { brand: "#2B1A12", accent: "#7B4A2A", tint: "#F7EFE4" },
     mockup: {
@@ -251,6 +253,7 @@ export const projects: Project[] = [
       platform: "Web · Responsive",
     },
     liveUrl: "https://agri-central-five.vercel.app",
+    repos: ["https://github.com/Madrigal-Carl/AgriCentral"],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Mongoose", "TanStack Query", "Tailwind CSS", "Cloudinary", "Valkey", "Brevo", "Vercel", "Render"],
     theme: { brand: "#0F3D2E", accent: "#0F7A4F", tint: "#F4F6F5" },
     mockup: {
@@ -325,6 +328,7 @@ export const projects: Project[] = [
       timeline: "Completed Apr 2026",
       platform: "Web",
     },
+    repos: ["https://github.com/Madrigal-Carl/SwiftDocs"],
     stack: ["React", "Express", "Zustand", "Sequelize", "MySQL", "Docker"],
     theme: { brand: "#1E3A8A", accent: "#2563EB", tint: "#EFF4FF" },
     mockup: {
@@ -392,6 +396,7 @@ export const projects: Project[] = [
       timeline: "Completed Mar 2026",
       platform: "Web",
     },
+    repos: ["https://github.com/Madrigal-Carl/Tableo"],
     stack: ["React", "Express", "Sequelize", "MySQL"],
     theme: { brand: "#140F4C", accent: "#1A2DBF", tint: "#EEF0FD" },
     mockup: {
@@ -454,6 +459,7 @@ export const projects: Project[] = [
       timeline: "Completed Dec 2025",
       platform: "Android app · Web portal",
     },
+    repos: ["https://github.com/Madrigal-Carl/shape-website", "https://github.com/Madrigal-Carl/shape_mobile"],
     stack: ["Flutter", "Dart", "Flame Engine", "SQLite", "Laravel", "Livewire", "PHP", "MySQL", "Tailwind CSS"],
     theme: { brand: "#173B78", accent: "#2A64C4", tint: "#EEF5FF" },
     mockup: {
@@ -529,6 +535,7 @@ export const projects: Project[] = [
       platform: "Web",
     },
     liveUrl: "https://carscanai.onrender.com/",
+    repos: ["https://github.com/Madrigal-Carl/CarScanAi"],
     stack: ["Python", "PyTorch", "FastAPI", "JavaScript", "HTML", "Tailwind CSS", "Render"],
     theme: { brand: "#161C2C", accent: "#2563EB", tint: "#EFF4FF" },
     mockup: {
@@ -590,6 +597,7 @@ export const projects: Project[] = [
       timeline: "Completed Nov 2025",
       platform: "Web · Responsive",
     },
+    repos: ["https://github.com/Madrigal-Carl/chlsmartsolutions"],
     stack: ["Laravel", "Livewire", "PHP", "MySQL"],
     theme: { brand: "#203D3E", accent: "#3F7D19", tint: "#F1F7EC" },
     mockup: {

@@ -47,6 +47,8 @@ export type Project = {
   };
   /** When set, the page shows "Live site"; otherwise "Demo on request". */
   liveUrl?: string;
+  /** Public GitHub repos, shown as "Source code" links. Leave out for private client code. */
+  repos?: string[];
   stack: string[];
   theme: {
     /** Dark colour: mockup panel, product tour, footer, floating button. */
@@ -76,7 +78,6 @@ export type Project = {
     title: string;
     summary: string;
     stats: Stat[];
-    learned?: string;
   };
   tour: {
     title: string;

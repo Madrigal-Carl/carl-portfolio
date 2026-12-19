@@ -41,6 +41,18 @@ export function CaseIntro({ project }: { project: Project }) {
             )}
           </dd>
         </div>
+        {project.repos && (
+          <div>
+            <dt className="mb-1.5 text-[13px] text-muted">Source code</dt>
+            <dd className="flex flex-col gap-1 font-semibold">
+              {project.repos.map((repo) => (
+                <a key={repo} href={repo} target="_blank" rel="noopener noreferrer" className="underline transition-colors hover:text-muted">
+                  {repo.split("/").pop()}
+                </a>
+              ))}
+            </dd>
+          </div>
+        )}
       </dl>
       <div className="flex flex-wrap items-center gap-2">
         <span className="mr-2 text-[13px] text-muted">Built with</span>
@@ -151,12 +163,6 @@ export function ResultSection({ project }: { project: Project }) {
           </div>
         ))}
       </div>
-      {result.learned && (
-        <div className="flex flex-wrap gap-10 border-t border-tint pt-10">
-          <h3 className="flex-[1_1_280px] font-display text-2xl font-semibold text-brand">What I learned</h3>
-          <p className={`flex-[2_1_520px] ${introText}`}>{result.learned}</p>
-        </div>
-      )}
     </section>
   );
 }

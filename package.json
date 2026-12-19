@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cv": "node scripts/resume.mts public/cv/Carl-Madrigal-CV.pdf"
   },
   "dependencies": {
     "lucide-react": "^1.88.0",

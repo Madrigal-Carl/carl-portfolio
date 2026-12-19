@@ -11,6 +11,7 @@ npm run dev        # http://localhost:3000
 npm run build      # production build (all pages prerendered)
 npm start          # serve the production build
 npm run lint
+npm run cv         # rebuild public/cv/Carl-Madrigal-CV.pdf from the site data
 ```
 
 Requires Node.js 20.9 or newer.
@@ -33,6 +34,17 @@ All text and images come from two data files — you rarely need to touch the co
   - its case study at `/projects/<slug>` (theme colours, problem, solution, result, product tour, live site or "Request a demo").
 - **`src/lib/site.ts`** — your profile, links, CV, highlight numbers, tech stack, experience and education.
 
+### The resume is generated from the site
+
+`scripts/resume.mts` builds a one-page resume from `site.ts` (summary, skills, experience, education) and three projects from `projects.ts` (`resumeProjects` at the top of the script), and prints it to PDF with Microsoft Edge. Edit the site data, then:
+
+```bash
+npm run cv                                             # the CV the site links to
+node scripts/resume.mts ~/Downloads/RESUME_PHOTO.pdf path/to/photo.jpg   # a copy with a photo
+```
+
+The script fails if the resume no longer fits on one page.
+
 The shape of a project is documented in `src/lib/types.ts`.
 
 ### Add a new project
@@ -44,28 +56,19 @@ The shape of a project is documented in `src/lib/types.ts`.
 
 Tips:
 
+- `repos` lists public GitHub repos, shown as "Source code" links. Leave it out for private client code.
 - `liveUrl` set → the page shows "Live site" and a floating **Visit live site** button. Left out → "Demo on request" and a **Request a demo** email button.
 - `theme.brand` / `accent` / `tint` recolour the whole case study (panel, labels, chips, stat cards, product tour, footer). Pick a `brand` dark enough for white text.
 - Leave out `mockup` or a tour screen's `image` and the page shows dashed placeholders in the same layout.
 - `solution.items[n]` is labelled "Answers problem n + 1", so keep them in the same order as `problem.items`.
 
-## Still to fill in
-
-Text in `[brackets]` inside `src/lib/projects.ts` is placeholder copy, for example:
-
-- result numbers and "What I learned" for each project,
-- CarScanAI's problem cards,
-- Regray's problem cards (drafted from the resume — please confirm),
-- mockups and product tour screenshots for every project except AgriCentral,
-- theme colours for projects other than AgriCentral (currently stand-ins).
-
-Also double-check the highlight numbers in `src/lib/site.ts` (`₱100K+`, `20+` projects).
-
 ## Deploy
 
-Deploys to Vercel with no configuration. Set `NEXT_PUBLIC_SITE_URL` to your final domain (see `.env.example`) so link previews use absolute URLs.
+Deploys to Vercel with no configuration. URLs in link previews, `sitemap.xml` and `robots.txt` default to `https://carl-madrigal.vercel.app`; set `NEXT_PUBLIC_SITE_URL` (see `.env.example`) if the domain changes.
+
+The downloadable CV is `public/cv/Carl-Madrigal-CV.pdf` — run `npm run cv` after changing the site data, and commit the new PDF.
 
 ## Credits
 
-- Fonts: Inter and Space Grotesk, self-hosted from Fontsource (SIL Open Font License — see `src/app/fonts/`).
+- Fonts: Inter and Space Grotesk, self-hosted from Fontsource (SIL Open Font License — see `src/app/fonts/`). The resume uses Poppins and Figtree (`scripts/fonts/`, also SIL OFL).
 - Tech logos: Devicon and Simple Icons. UI icons: Lucide.

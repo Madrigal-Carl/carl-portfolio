@@ -24,7 +24,11 @@ export function Experience() {
               <h3 className="text-xl font-semibold">
                 {item.role} <span className="font-normal text-muted">· {item.company}</span>
               </h3>
-              <p className="text-base leading-[1.6] text-body">{item.description}</p>
+              <ul className="flex list-disc flex-col gap-1 pl-5 text-base leading-[1.6] text-body">
+                {item.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
             </div>
           </li>
         ))}
