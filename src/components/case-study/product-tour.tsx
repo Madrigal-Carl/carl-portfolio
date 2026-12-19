@@ -106,10 +106,8 @@ export function ProductTour({ projectName, title, screens }: ProductTourProps) {
                         : `${screen.name} screen, screenshot coming soon`
                       : `Go to the ${screen.name} screen`
                   }
-                  className={`tour-slide relative aspect-[1600/919] overflow-hidden rounded-[14px] bg-white transition-[opacity,transform,box-shadow] duration-500 ${
-                    active
-                      ? "scale-100 cursor-zoom-in opacity-100 shadow-[0_30px_80px_rgba(0,0,0,0.35)]"
-                      : "scale-[.94] cursor-pointer opacity-35"
+                  className={`tour-slide relative aspect-[1600/919] transition-[opacity,transform] duration-500 ${
+                    active ? "scale-100 cursor-zoom-in opacity-100" : "scale-[.94] cursor-pointer opacity-35"
                   }`}
                 >
                   {screen.image ? (
@@ -119,7 +117,10 @@ export function ProductTour({ projectName, title, screens }: ProductTourProps) {
                       fill
                       draggable={false}
                       sizes="(max-width: 640px) 88vw, 920px"
-                      className="select-none object-contain"
+                      // drop-shadow follows the screenshot, not the transparent letterbox around it
+                      className={`select-none object-contain transition-[filter] duration-500 ${
+                        active ? "drop-shadow-[0_30px_40px_rgba(0,0,0,0.35)]" : ""
+                      }`}
                     />
                   ) : (
                     <span className="flex size-full items-center justify-center rounded-[14px] border-2 border-dashed border-[#bdbdbd] text-[15px] font-medium text-muted">
