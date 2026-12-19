@@ -124,7 +124,7 @@ export const experience = [
   },
   {
     period: "Sep 2026 — Present",
-    place: "Marinduque · Part-time",
+    place: "Remote · Part-time",
     role: "Tech Lead",
     company: "Overseas Placement Association of the Philippines",
     points: [
@@ -144,7 +144,7 @@ export const experience = [
   },
   {
     period: "Jan 2024 — Aug 2026",
-    place: "Marinduque",
+    place: "Remote",
     role: "Freelance Full-Stack Developer",
     company: "Self-employed",
     points: [
